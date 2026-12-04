@@ -12,6 +12,7 @@ Supports Claude Code, Cursor, Codex, Gemini CLI, and OpenCode.
 | Skill | Purpose |
 |---|---|
 | `branchout` | Entry point: environment detection, CLI reference, installation |
+| `todo` | Daily todo list for a workspace, layered from team config in the workspace and the user's own in `~/branchout/<name>/todo/` |
 
 
 ## Installation
